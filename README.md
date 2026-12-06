@@ -66,7 +66,7 @@
 
 Nimbo Weather delivers a minute‑by‑minute rain nowcast API for most of Europe, offering point forecasts via a simple HTTP GET that returns detailed textual descriptions and map tiles in XYZ format for the next three hours. The service includes a free tier with 20,000 calls per month, commercial plans, and guarantees no tracking, advertising, or storage of query data. It provides real‑time radar‑based precipitation data, status endpoints, and comprehensive documentation for developers.
 
-**Areas:** Weather · API · Rain · Europe · Forecast
+**Areas:** Weather · Rain · Europe · Forecast · API
 
 ## Nimbo Weather on APIs.io
 
@@ -141,36 +141,36 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.4** — developing · rubric 0.28.0 · scored 2026-11-18
+**Kin Score 49.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 53.6 |
-| Contract governance | 79.1 |
+| Discoverability | 71.4 |
+| Contract quality | 65.3 |
+| Contract governance | 22.0 |
 | Operational transparency | 19.0 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 59.1 |
+| Access clarity | 61.7 |
 
-**Agent readiness 32.3** — agent-ready
+**Agent readiness 33.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
-| Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | na |
+| MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
@@ -178,6 +178,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
