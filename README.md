@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nimbo Weather delivers a minute‑by‑minute rain nowcast API for most of Europe, offering point forecasts via a simple HTTP GET that returns detailed textual descriptions and map tiles in XYZ format for the next three hours. The service includes a free tier with 20,000 calls per month, commercial plans, and guarantees no tracking, advertising, or storage of query data. It provides real‑time radar‑based precipitation data, status endpoints, and comprehensive documentation for developers. The platform is built for easy integration, supports high‑frequency updates, and is backed by reliable infrastructure ensuring low latency and high availability for weather‑critical applications.
+Nimbo Weather delivers a minute‑by‑minute rain nowcast API for most of Europe, offering point forecasts via a simple HTTP GET that returns detailed textual descriptions and map tiles in XYZ format for the next three hours. The service includes a free tier with 20,000 calls per month, commercial plans, and guarantees no tracking, advertising, or storage of query data. It provides real‑time radar‑based precipitation data, status endpoints, and comprehensive documentation for developers.
 
 **Areas:** Weather · Rain · Europe · Forecast · API
 
@@ -72,18 +72,13 @@ Nimbo Weather delivers a minute‑by‑minute rain nowcast API for most of Europ
 
 Everything profiled for Nimbo Weather is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nimboweather-com/](https://apis.io/providers/nimboweather-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (5)
 
 - [Nimbo Weather Frames API](https://apis.io/apis/nimboweather-com/nimboweather-com-frames-api/) — The frames API from Nimbo Weather — 1 operation(s) for frames.
 - [Nimbo Weather Keys API](https://apis.io/apis/nimboweather-com/nimboweather-com-keys-api/) — The keys API from Nimbo Weather — 1 operation(s) for keys.
+- [Nimbo Weather Nowcast API](https://apis.io/apis/nimboweather-com/nimboweather-com-nowcast-api/) — The nowcast API from Nimbo Weather — 1 operation(s) for nowcast.
 - [Nimbo Weather Status API](https://apis.io/apis/nimboweather-com/nimboweather-com-status-api/) — The status API from Nimbo Weather — 1 operation(s) for status.
 - [Nimbo Weather Tiles API](https://apis.io/apis/nimboweather-com/nimboweather-com-tiles-api/) — The tiles API from Nimbo Weather — 3 operation(s) for tiles.
-- [Nimbo Weather API key usage API](https://apis.io/apis/nimboweather-com/nimboweather-com-api-key-usage-api/) — Your API key's plan and how many requests are left this month.
-- [Nimbo Weather Map palettes API](https://apis.io/apis/nimboweather-com/nimboweather-com-map-palettes-api/) — The colour scales of the rain map tiles, to draw a matching legend.
-- [Nimbo Weather Nowcast API](https://apis.io/apis/nimboweather-com/nimboweather-com-nowcast-api/) — The nowcast API from Nimbo Weather — 1 operation(s) for nowcast.
-- [Nimbo Weather Rain nowcast API](https://apis.io/apis/nimboweather-com/nimboweather-com-rain-nowcast-api/) — Minute-by-minute rain forecast for any point in Europe: will it rain in the next 3 hours, when it starts and stops, rain rate and probability every 5…
-- [Nimbo Weather Rain radar map tiles API](https://apis.io/apis/nimboweather-com/nimboweather-com-rain-radar-map-tiles-api/) — XYZ map tiles of rain over Europe: the last 6 hours of weather radar and the rain forecast up to 3 hours ahead, for an animated rain radar layer in Leaflet,…
-- [Nimbo Weather Service status API](https://apis.io/apis/nimboweather-com/nimboweather-com-service-status-api/) — Whether the rain forecast API answers and the forecast is fresh. No key needed.
 
 ### Published properties
 
